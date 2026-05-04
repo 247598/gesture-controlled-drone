@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.env
+.venv
+venv/
+
+# Data files
+*.csv
+*.pcap
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
