@@ -17,6 +17,4 @@ This project is a team-based prototype for controlling a drone using hand gestur
 - ESP32
 - MPU6050
 
-## Notes
-- This repository contains the project documentation and code components related to gesture recognition and control logic.
-- Add code files, sample data, and any hardware setup instructions as needed.
+
